@@ -140,6 +140,26 @@ The LOX family consists of focused libraries rather than one large framework:
 
 ## Industrial, data, and desktop projects
 
+### NEXORA — Deterministic learning and intelligent computational systems
+
+A family of independent C11 libraries designed for resource-constrained systems, deterministic learning, contextual memory, pattern recognition, and adaptive data processing.
+
+- [`nexora-memory`](https://github.com/Vanderhell/nexora-memory) — bounded contextual sequence memory, symbol prediction, and deterministic retention
+- [`nexora-adapt`](https://github.com/Vanderhell/nexora-adapt) — bounded sequence learning, prefix-based classification, and pattern canonicalization
+- [`nexora-assoc`](https://github.com/Vanderhell/nexora-assoc) — sparse binary pattern classification and associative retrieval using Hamming distance
+- [`nexora-predict`](https://github.com/Vanderhell/nexora-predict) — integer-based trend estimation, adaptive prediction, and anomaly detection
+- [`nexora-rules`](https://github.com/Vanderhell/nexora-rules) — binary relationship learning, implication and exclusion rules, and association monitoring
+- [`nexora-graph`](https://github.com/Vanderhell/nexora-graph) — bounded temporal event graphs and sequential association analysis
+- [`nexora-compress`](https://github.com/Vanderhell/nexora-compress) — lossless hierarchical tree compression and repeated-subtree deduplication
+- [`nexora-organic`](https://github.com/Vanderhell/nexora-organic) — bounded self-organizing binary networks and deterministic local interaction mechanisms
+
+**Integration and development tools — currently private**
+
+- `nexora-sdk` — unified C11 integration layer, memory planning, module composition, and deterministic execution graphs
+- `nexora-studio` — visual WPF development environment for configuring, composing, executing, and analyzing NEXORA computational modules
+
+---
+
 ### Industrial communication and IoT
 
 - [`IOBusMonitor`](https://github.com/Vanderhell/IOBusMonitor) — desktop tool for Modbus TCP/RTU and Siemens S7 PLCs
