@@ -118,6 +118,23 @@ The LOX family consists of focused libraries rather than one large framework:
 - [`quantelis`](https://github.com/Vanderhell/quantelis) — fixed-point scaling, interpolation, smoothing, and numerical transforms
 - [`modulenta`](https://github.com/Vanderhell/modulenta) — bounded indexing, representation transforms, selection, and compact state helpers
 - [`locadex`](https://github.com/Vanderhell/locadex) — grid, voxel, Morton, and bounded spatial-index calculations
+- [`arithexa`](https://github.com/Vanderhell/arithexa) — checked integer arithmetic, rational numbers, modular counters, combinatorial ranking, and bounded numerical calculations
+- [`bitvanta`](https://github.com/Vanderhell/bitvanta) — fixed-width bit manipulation, binary coding, sequence transforms, and compact bit-level operations
+- [`codivera`](https://github.com/Vanderhell/codivera) — binary encoding, checksums, error correction, protocol framing, and data conversion
+- [`combinera`](https://github.com/Vanderhell/combinera) — combinatorial counting, ranking, permutations, deterministic sequence generators, and polygonal-number calculations
+- [`geomaris`](https://github.com/Vanderhell/geomaris) — fixed-width geometry, coordinate transforms, bounding shapes, and spatial predicates
+- [`gridelis`](https://github.com/Vanderhell/gridelis) — bounded grid and voxel indexing, neighborhood lookup, Hilbert mappings, and hierarchical spatial paths
+- [`nomenza`](https://github.com/Vanderhell/nomenza) — decimal digit manipulation, radix conversion, signed integer encodings, and packed-decimal validation
+- [`orderia`](https://github.com/Vanderhell/orderia) — deterministic sorting, ranking, selection, searching, and lookup-table operations
+- [`phaselis`](https://github.com/Vanderhell/phaselis) — phase representation, angular mappings, phase unwrapping, and periodic calculations
+- [`quantiva`](https://github.com/Vanderhell/quantiva) — fixed-point arithmetic, scaling, interpolation, numerical approximations, and estimation
+- [`regulenta`](https://github.com/Vanderhell/regulenta) — checked limits, state qualification, hysteresis, debounce, and bounded control operations
+- [`rendera`](https://github.com/Vanderhell/rendera) — compact graphics, raster scanning, color conversion, animation easing, and text-layout primitives
+- [`sensorium`](https://github.com/Vanderhell/sensorium) — sensor sampling, calibration, fusion, filtering, and measurement conversion
+- [`signova`](https://github.com/Vanderhell/signova) — deterministic digital signal processing, FIR/IIR filters, spectral analysis, oscillators, and waveform measurements
+- [`statelis`](https://github.com/Vanderhell/statelis) — statistics, probability, histogram processing, classification, clustering, and stateful estimation
+- [`storevia`](https://github.com/Vanderhell/storevia) — deterministic storage and transfer bookkeeping, DMA chunking, EEPROM wear-slot selection, and fixed-pool indexing
+- [`temporis`](https://github.com/Vanderhell/temporis) — time conversion, modular counters, scheduling arithmetic, calendar utilities, and protocol deadlines
 
 ---
 
